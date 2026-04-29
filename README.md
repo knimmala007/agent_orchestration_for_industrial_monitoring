@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Project-297A
 
 ## Overview
@@ -41,3 +42,6 @@ Project-297A/
 ```bash
 pytest tests/
 ```
+=======
+# agent_orchestration_for_industrial_monitoring
+>>>>>>> 1358e36b5fc7393c2f58fdb59fc36a3a6fec89ec
