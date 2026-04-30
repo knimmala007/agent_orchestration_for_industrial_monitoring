@@ -1,4 +1,4 @@
-modules = ["nodejs-24", "python-3.12"]
+modules = ["nodejs-24", "python-3.11"]
 
 [deployment]
 router = "application"
@@ -29,4 +29,4 @@ externalPort = 80
 
 [nix]
 channel = "stable-25_05"
-packages = ["glibcLocales", "libxcrypt", "oneDNN", "re2"]
+packages = ["glibcLocales", "libxcrypt", "oneDNN", "pkg-config", "re2", "xsimd"]
