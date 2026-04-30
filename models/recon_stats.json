@@ -1,0 +1,7 @@
+{
+  "recon_mean": 0.2870062770606536,
+  "recon_std": 0.13478802226313705,
+  "threshold_watch": 0.42179429932379064,
+  "threshold_warning": 0.5565823215869277,
+  "threshold_critical": 0.6913703438500648
+}
